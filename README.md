@@ -241,6 +241,4 @@ Coverage areas:
 
 ## Limitations
 
-- The live Groq call path has been verified against a mocked provider only. Running it with a real key is a manual step described in the Testing section.
-- Thresholds are fixed constants, as specified. They are not configurable via environment variables.
-- Disk utilization covers a single path, not every volume.
+- The live Groq call was verified with a real API key using the `openai/gpt-oss-20b` model. Unit and API tests use a mocked provider so they run offline.
